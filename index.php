@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <?php 
+     echo  "<H1 style='color:red' >w1sarayut sangpara 12 bit2/3 12</H1>";
+    ?>
+    
+     <form action="">
+        <label for="">เลขแม่สูตรคูณ</label> <br>
+        <input  type="number" name="num" id=""> 
+        <input type="submit" value="คำนวณ">
+
+     </form>
+
+     <?php
+       if(isset($_GET["num"])){
+        $num = $_GET["num"];
+        echo"<h2>สูตรคูณแม่" . $num ." </h2>";
+
+        for($i = 1; $i <= 12; $i++){
+           echo $i ."<br>";
+        }
+       }
+     ?>
+</body>
+</html>
