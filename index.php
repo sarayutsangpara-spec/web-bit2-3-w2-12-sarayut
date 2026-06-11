@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-</head>
-<style>
+    <style>
 *{
     margin:0;
     padding:0;
@@ -118,7 +117,7 @@ span{
     font-weight:bold;
     text-align:center;
     border:1px solid rgba(255,255,255,.2);
-    transition:.3s;
+    transition:.3s; 
 }
 
 span:hover{
@@ -126,6 +125,8 @@ span:hover{
     background:rgba(255,255,255,.25);
 }
 </style>
+</head>
+
 
 <body>
 
